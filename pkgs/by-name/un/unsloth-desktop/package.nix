@@ -34,7 +34,7 @@ let
       owner = "unslothai";
       repo = "unsloth";
       tag = "v${finalAttrs.version}";
-      sha256 = "sha256-/6Uxs6vwvyHK5V0o1re5xj3hzHITb4Qq5gjqD/rjtus=";
+      hash = "sha256-/6Uxs6vwvyHK5V0o1re5xj3hzHITb4Qq5gjqD/rjtus=";
     };
 
     cargoRoot = "studio/src-tauri";
@@ -46,7 +46,7 @@ let
       name = "${finalAttrs.pname}-${finalAttrs.version}-npm-deps";
       inherit (finalAttrs) src;
       sourceRoot = "${finalAttrs.src.name}/${finalAttrs.npmRoot}";
-      sha256 = "sha256-RP92ozNwntkr2KwUMO73nK6C1+ru3CKIRhRfC/rDDm8=";
+      hash = "sha256-RP92ozNwntkr2KwUMO73nK6C1+ru3CKIRhRfC/rDDm8=";
     };
 
     cargoBuildFlags = [
