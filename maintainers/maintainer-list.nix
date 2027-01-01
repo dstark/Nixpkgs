@@ -8097,12 +8097,6 @@
     github = "dsluijk";
     githubId = 8537327;
   };
-  dstark = {
-    name = "J. David Stark";
-    email = "david@jdavidstark.com";
-    github = "dstark";
-    githubId = 205528;
-  };
   dstathis = {
     email = "dylan.stephano-shachter@canonical.com";
     github = "dstathis";
