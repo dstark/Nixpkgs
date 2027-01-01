@@ -629,6 +629,7 @@ in
     imports = [ ./envoy.nix ];
     _module.args.envoyPackage = pkgs.envoy-bin;
   };
+  epmd = runTest ./epmd.nix;
   ergo = runTest ./ergo.nix;
   ergochat = runTest ./ergochat.nix;
   ersatztv = runTest ./ersatztv.nix;
@@ -717,10 +718,12 @@ in
   fontconfig-default-fonts = runTest ./fontconfig-default-fonts.nix;
   forgejo = import ./forgejo.nix {
     inherit runTest;
+    pkgs = pkgsLinux;
     forgejoPackage = pkgsLinux.forgejo;
   };
   forgejo-lts = import ./forgejo.nix {
     inherit runTest;
+    pkgs = pkgsLinux;
     forgejoPackage = pkgsLinux.forgejo-lts;
   };
   freescout = import ./freescout {

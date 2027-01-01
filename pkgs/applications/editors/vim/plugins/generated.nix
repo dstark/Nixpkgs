@@ -15316,6 +15316,19 @@ final: prev: {
     meta.hydraPlatforms = [ ];
   };
 
+  plugman-nvim = buildVimPlugin {
+    pname = "plugman.nvim";
+    version = "0-unstable-2027-01-01";
+    src = fetchgit {
+      url = "https://codeberg.org/arduinohatesme/plugman.nvim";
+      rev = "ed1fea5c1622abc530e715e9e4c1d090d70e74c7";
+      hash = "sha256-MFK06RlUnaov7OJBQeHieYB4iAqnbtOGNuzdgMOkDxw=";
+    };
+    meta.homepage = "https://codeberg.org/arduinohatesme/plugman.nvim";
+    meta.license = unfree;
+    meta.hydraPlatforms = [ ];
+  };
+
   poimandres-nvim = buildVimPlugin {
     pname = "poimandres.nvim";
     version = "0.6.0-unstable-2024-10-19";
@@ -15735,6 +15748,20 @@ final: prev: {
     };
     meta.homepage = "https://github.com/jbyuki/quickmath.nvim/";
     meta.license = getLicenseFromSpdxId "MIT";
+    meta.hydraPlatforms = [ ];
+  };
+
+  quickshell-completions-nvim = buildVimPlugin {
+    pname = "quickshell-completions.nvim";
+    version = "0-unstable-2026-04-11";
+    src = fetchFromGitHub {
+      owner = "cushycush";
+      repo = "quickshell-completions.nvim";
+      rev = "24d33e3e5ece794615708759f83fb2d612de6e05";
+      hash = "sha256-FjmXjRBLX/2+WiBMB7tYGppGFMjF8KCAdagdmW6FKlI=";
+    };
+    meta.homepage = "https://github.com/cushycush/quickshell-completions.nvim/";
+    meta.license = unfree;
     meta.hydraPlatforms = [ ];
   };
 
@@ -24312,6 +24339,20 @@ final: prev: {
       hash = "sha256-Hysz5n9OafR58eK4MdPQf1x+nPi7a8Pe6vdwvWz28Ac=";
     };
     meta.homepage = "https://github.com/jpalardy/vim-slime/";
+    meta.license = getLicenseFromSpdxId "MIT";
+    meta.hydraPlatforms = [ ];
+  };
+
+  vim-slime-cells = buildVimPlugin {
+    pname = "vim-slime-cells";
+    version = "0-unstable-2022-11-17";
+    src = fetchFromGitHub {
+      owner = "Klafyvel";
+      repo = "vim-slime-cells";
+      rev = "2252bc83fc0174c8e67bcf9a519edf2d328b8bc9";
+      hash = "sha256-d3+uH+LuIbrBFNp5BCHca2m94RN2asGgzQojC2f6yoQ=";
+    };
+    meta.homepage = "https://github.com/Klafyvel/vim-slime-cells/";
     meta.license = getLicenseFromSpdxId "MIT";
     meta.hydraPlatforms = [ ];
   };

@@ -6,6 +6,8 @@
 lib.makeScope newScope (self: {
   mkLibretroCore = self.callPackage ./mkLibretroCore.nix { };
 
+  amiberry = self.callPackage ./cores/amiberry.nix { };
+
   applewin = self.callPackage ./cores/applewin.nix { };
 
   atari800 = self.callPackage ./cores/atari800.nix { };
@@ -42,6 +44,8 @@ lib.makeScope newScope (self: {
 
   bluemsx = self.callPackage ./cores/bluemsx.nix { };
 
+  boytacean = self.callPackage ./cores/boytacean.nix { };
+
   bsnes = self.callPackage ./cores/bsnes.nix { };
 
   bsnes-hd = self.callPackage ./cores/bsnes-hd.nix { };
@@ -54,7 +58,11 @@ lib.makeScope newScope (self: {
 
   cap32 = self.callPackage ./cores/cap32.nix { };
 
+  cemu = self.callPackage ./cores/cemu.nix { };
+
   citra = self.callPackage ./cores/citra.nix { };
+
+  craft = self.callPackage ./cores/craft.nix { };
 
   desmume = self.callPackage ./cores/desmume.nix { };
 
@@ -120,6 +128,10 @@ lib.makeScope newScope (self: {
 
   jollycv = self.callPackage ./cores/jollycv.nix { };
 
+  lowresnx = self.callPackage ./cores/lowresnx.nix { };
+
+  lutro = self.callPackage ./cores/lutro.nix { };
+
   mame = self.callPackage ./cores/mame.nix { };
 
   mame2000 = self.callPackage ./cores/mame2000.nix { };
@@ -144,9 +156,13 @@ lib.makeScope newScope (self: {
 
   mesen-s = self.callPackage ./cores/mesen-s.nix { };
 
+  mesen2 = self.callPackage ./cores/mesen2.nix { };
+
   meteor = self.callPackage ./cores/meteor.nix { };
 
   mgba = self.callPackage ./cores/mgba.nix { };
+
+  mojozork = self.callPackage ./cores/mojozork.nix { };
 
   mrboom = self.callPackage ./cores/mrboom.nix { };
 
@@ -163,6 +179,8 @@ lib.makeScope newScope (self: {
   nxengine = self.callPackage ./cores/nxengine.nix { };
 
   o2em = self.callPackage ./cores/o2em.nix { };
+
+  oberon = self.callPackage ./cores/oberon.nix { };
 
   openlara = self.callPackage ./cores/openlara.nix { };
 
@@ -203,6 +221,8 @@ lib.makeScope newScope (self: {
 
   quicknes = self.callPackage ./cores/quicknes.nix { };
 
+  retro8 = self.callPackage ./cores/retro8.nix { };
+
   same_cdi = self.callPackage ./cores/same_cdi.nix { }; # the name is not a typo
 
   sameduck = self.callPackage ./cores/sameduck.nix { };
@@ -229,6 +249,8 @@ lib.makeScope newScope (self: {
 
   stella2014 = self.callPackage ./cores/stella2014.nix { };
 
+  superbroswar = self.callPackage ./cores/superbroswar.nix { };
+
   swanstation = self.callPackage ./cores/swanstation.nix { };
 
   tgbdual = self.callPackage ./cores/tgbdual.nix { };
@@ -240,6 +262,8 @@ lib.makeScope newScope (self: {
   tic80 = self.callPackage ./cores/tic80.nix { };
 
   twenty-fortyeight = self.callPackage ./cores/twenty-fortyeight.nix { };
+
+  uzdoom = self.callPackage ./cores/uzdoom.nix { };
 
   uzem = self.callPackage ./cores/uzem.nix { };
 
@@ -270,6 +294,8 @@ lib.makeScope newScope (self: {
   vice-xvic = self.callPackage ./cores/vice.nix { type = "xvic"; };
 
   virtualjaguar = self.callPackage ./cores/virtualjaguar.nix { };
+
+  vita3k = self.callPackage ./cores/vita3k.nix { };
 
   x1 = self.callPackage ./cores/x1.nix { };
 

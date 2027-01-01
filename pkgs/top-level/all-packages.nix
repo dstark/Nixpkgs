@@ -1360,6 +1360,8 @@ with pkgs;
       '';
     });
 
+  cement = with python3Packages; toPythonApplication cement;
+
   cleanit = with python3Packages; toPythonApplication cleanit;
 
   clickgen = with python3Packages; toPythonApplication clickgen;
@@ -3998,7 +4000,7 @@ with pkgs;
 
   luajit = if stdenv.hostPlatform.isRiscV64 then luajit_openresty else luajit_2_1;
 
-  luarocks = lua52Packages.luarocks;
+  luarocks = lua55Packages.luarocks;
   luarocks-nix = lua52Packages.luarocks-nix;
 
   ### END OF LUA
@@ -5245,16 +5247,6 @@ with pkgs;
     gdktarget = "x11";
   };
 
-  # On darwin gtk uses cocoa by default instead of x11.
-  gtk3-x11 = gtk3.override {
-    cairo = cairo.override { x11Support = true; };
-    pango = pango.override {
-      cairo = cairo.override { x11Support = true; };
-      x11Support = true;
-    };
-    x11Support = true;
-  };
-
   gtk-mac-integration-gtk2 = gtk-mac-integration.override {
     gtk = gtk2;
   };
@@ -5780,7 +5772,6 @@ with pkgs;
 
   inherit (callPackages ../by-name/li/libressl { })
     # When you remove a version here, add a notice in aliases.nix.
-    libressl_4_3
     libressl_4_4
     ;
 

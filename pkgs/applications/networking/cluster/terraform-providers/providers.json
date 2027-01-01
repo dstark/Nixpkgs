@@ -45,13 +45,13 @@
     "vendorHash": "sha256-P6PRpRNFPUhChZtQribHHG01eiMTytRuWDJu1mKi42k="
   },
   "aliyun_alicloud": {
-    "hash": "sha256-kH4pAMfMur+OXC8YBeFWJrjXhfCEjfZcwom7tE5mj7Y=",
+    "hash": "sha256-vzoIioQQNknGttb3SC0XxwtmBYQ6ptCkMTdzvxFsbh8=",
     "homepage": "https://registry.terraform.io/providers/aliyun/alicloud",
     "owner": "aliyun",
     "repo": "terraform-provider-alicloud",
-    "rev": "v2.7.0",
+    "rev": "v2.8.0",
     "spdx": "MPL-2.0",
-    "vendorHash": "sha256-bnd1bilN5pf3detQMgnfklAXl4WsNUQIR0ULwktT63s="
+    "vendorHash": "sha256-qbCyhuNPyAq1YVMlISN6pxlJg5Z9gCCA9O5PkX+ZA+U="
   },
   "aminueza_minio": {
     "hash": "sha256-qCR6P//RWs2aiD6O3Lkbr0tqZyZ9+3p88+Z+Nf5kn4w=",
@@ -714,11 +714,11 @@
     "vendorHash": "sha256-4zwcIk0+WJSvqSutNvFtG9jn4frvALPcwZWleMgKdnY="
   },
   "huaweicloud_huaweicloud": {
-    "hash": "sha256-gOKsuyZuHdeRjWHWe2RAhYDWJprngJao2wov8q5qS54=",
+    "hash": "sha256-JjZOCiz6GvpjJvtThVx6O5j0sPConpJsEW95THJOeYI=",
     "homepage": "https://registry.terraform.io/providers/huaweicloud/huaweicloud",
     "owner": "huaweicloud",
     "repo": "terraform-provider-huaweicloud",
-    "rev": "v1.101.0",
+    "rev": "v1.103.0",
     "spdx": "MPL-2.0",
     "vendorHash": null
   },
@@ -1237,13 +1237,13 @@
     "vendorHash": "sha256-skswuFKhN4FFpIunbom9rM/FVRJVOFb1WwHeAIaEjn8="
   },
   "spacelift-io_spacelift": {
-    "hash": "sha256-39ZMnPZvjASvTevqcELqiRqSVY4K9tIPDnxW1xlpajk=",
+    "hash": "sha256-MkAA2WebofKesJIto2B/yojYor9+pPRSRVwqh3HbOqs=",
     "homepage": "https://registry.terraform.io/providers/spacelift-io/spacelift",
     "owner": "spacelift-io",
     "repo": "terraform-provider-spacelift",
-    "rev": "v1.62.0",
+    "rev": "v1.63.0",
     "spdx": "MIT",
-    "vendorHash": "sha256-++uwTmDixfseDF6dvfMQOdiavCcty1pqnj4qbMzEDlk="
+    "vendorHash": "sha256-kuSnxq882mUKoO72eoqyzQgJT4ifk90eELOIieLWMgg="
   },
   "splunk-terraform_signalfx": {
     "hash": "sha256-lfiUVfmC5LrQG1Fu7lyZbjcrsqXXbsZc5vuZkIyBNHg=",
@@ -1390,13 +1390,13 @@
     "vendorHash": "sha256-8pva3cc8ur/Ojufevdn64dtTxt/Hi+QL928ZRVTIFC4="
   },
   "timofurrer_desec": {
-    "hash": "sha256-ko04UMXGzholQhTQ4y/kKp0m+Y94TKPRxDSCZUcmllY=",
+    "hash": "sha256-YmgxanXLunmLFuXdCCZ+qgwys5C+6I6FctB0q8IKgU8=",
     "homepage": "https://registry.terraform.io/providers/timofurrer/desec",
     "owner": "timofurrer",
     "repo": "terraform-provider-desec",
-    "rev": "v0.6.4",
+    "rev": "v0.8.1",
     "spdx": "MPL-2.0",
-    "vendorHash": "sha256-Qgm97rmsDVz7nxHSoJtUeUkKLBsuJtO8Bz1eNfDgpPw="
+    "vendorHash": "sha256-xf0/NB18q2kuTRPt3Kj5T4sQJ42IKIFz+84WIAUWpO8="
   },
   "timohirt_hetznerdns": {
     "hash": "sha256-wmXZ6+5Ex3G2JUdw2is2VIo/X1X0V1Auw5KmYpGllug=",

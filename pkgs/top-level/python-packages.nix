@@ -4095,6 +4095,8 @@ self: super: with self; {
 
   cython = callPackage ../development/python-modules/cython { };
 
+  cython-cmake = callPackage ../development/python-modules/cython-cmake { };
+
   cython-test-exception-raiser =
     callPackage ../development/python-modules/cython-test-exception-raiser
       { };
@@ -4924,6 +4926,8 @@ self: super: with self; {
   django-pattern-library = callPackage ../development/python-modules/django-pattern-library { };
 
   django-payments = callPackage ../development/python-modules/django-payments { };
+
+  django-permissionedforms = callPackage ../development/python-modules/django-permissionedforms { };
 
   django-pgactivity = callPackage ../development/python-modules/django-pgactivity { };
 
@@ -11208,6 +11212,8 @@ self: super: with self; {
 
   minisbd = callPackage ../development/python-modules/minisbd { };
 
+  minitcl = callPackage ../development/python-modules/minitcl { };
+
   miniupnpc = callPackage ../development/python-modules/miniupnpc { };
 
   mintotp = callPackage ../development/python-modules/mintotp { };
@@ -13816,8 +13822,6 @@ self: super: with self; {
   periodictable = callPackage ../development/python-modules/periodictable { };
 
   periodiq = callPackage ../development/python-modules/periodiq { };
-
-  permissionedforms = callPackage ../development/python-modules/permissionedforms { };
 
   perplexityai = callPackage ../development/python-modules/perplexityai { };
 
@@ -16716,8 +16720,6 @@ self: super: with self; {
 
   pysindy = callPackage ../development/python-modules/pysindy { };
 
-  pysingleton = callPackage ../development/python-modules/pysingleton { };
-
   pyskyqhub = callPackage ../development/python-modules/pyskyqhub { };
 
   pyskyqremote = callPackage ../development/python-modules/pyskyqremote { };
@@ -18658,6 +18660,8 @@ self: super: with self; {
   responses = callPackage ../development/python-modules/responses { };
 
   respx = callPackage ../development/python-modules/respx { };
+
+  respx2 = callPackage ../development/python-modules/respx2 { };
 
   restfly = callPackage ../development/python-modules/restfly { };
 
@@ -23165,10 +23169,6 @@ self: super: with self; {
   webthing = callPackage ../development/python-modules/webthing { };
 
   webthing-ws = callPackage ../development/python-modules/webthing-ws { };
-
-  weconnect = callPackage ../development/python-modules/weconnect { };
-
-  weconnect-mqtt = callPackage ../development/python-modules/weconnect-mqtt { };
 
   weheat = callPackage ../development/python-modules/weheat { };
 
