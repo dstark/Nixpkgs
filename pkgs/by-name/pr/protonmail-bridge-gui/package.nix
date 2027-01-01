@@ -12,7 +12,6 @@
   gtest,
   sentry-native,
   protonmail-bridge,
-  fetchpatch2,
 }:
 
 let
@@ -21,17 +20,13 @@ in
 stdenv.mkDerivation (finalAttrs: {
   pname = "protonmail-bridge-gui";
 
+  # `version` and `src` come straight from the nixpkgs `protonmail-bridge`
+  # package, which fetches the upstream ProtonMail/proton-bridge release tag.
   inherit (protonmail-bridge) version src;
 
   patches = [
     # Use `gtest` from Nixpkgs to allow an offline build
     ./use-nix-googletest.patch
-    # fix: make libQt6WaylandEglClientHwIntegration conditional for Qt 6.10
-    (fetchpatch2 {
-      url = "https://github.com/daniel-fahey/proton-bridge/commit/7823fe4904186253798fc633724988d43dd642e0.patch?full_index=1";
-      relative = guiSourcePath;
-      hash = "sha256-2heMfZdXLL8/uyM0jZ860Jw76c+gHtc0G6pWmIRCONY=";
-    })
   ];
 
   nativeBuildInputs = [
@@ -71,6 +66,12 @@ stdenv.mkDerivation (finalAttrs: {
 
     # Don't build `bridge-gui-tester`
     sed -i "/add_subdirectory(bridge-gui-tester)/d" CMakeLists.txt
+  ''
+  + lib.optionalString (lib.versionAtLeast qt6.qtwayland.version "6.10") ''
+    # Qt 6.10 dropped libQt6WaylandEglClientHwIntegration, but upstream's
+    # DeployLinux.cmake still installs it unconditionally. Strip the reference
+    # instead of pulling a patch from a fork.
+    sed -i "/Qt6WaylandEglClientHwIntegration/d" bridge-gui/DeployLinux.cmake
   '';
 
   cmakeFlags = [
