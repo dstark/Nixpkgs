@@ -24,7 +24,7 @@
 }:
 
 let
-  version = "0.1.944-beta";
+  version = "0.1.945-beta";
 
   unsloth-desktop-unwrapped = rustPlatform.buildRustPackage (finalAttrs: {
     pname = "unsloth-desktop-unwrapped";
