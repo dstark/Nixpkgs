@@ -5,22 +5,24 @@
   php,
   versionCheckHook,
   makeBinaryWrapper,
+  installShellFiles,
   nix-update-script,
   withTurbo ? true,
 }:
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "phpstan";
-  version = "2.4.0";
+  version = "2.4.1";
 
   src = fetchFromGitHub {
     owner = "phpstan";
     repo = "phpstan";
     tag = finalAttrs.version;
-    hash = "sha256-MRISqcvv5/dG24lDMUd/9NiCsb68MFIACi40u8uwjaM=";
+    hash = "sha256-iqFBE2Kktb2P4EjnobRcme9iJwBDzTry9oq03k05iaw=";
   };
 
   nativeBuildInputs = [
+    installShellFiles
     makeBinaryWrapper
   ];
 
@@ -33,6 +35,10 @@ stdenv.mkDerivation (finalAttrs: {
           finalAttrs.passthru.php
         ]
       }
+  ''
+  + lib.optionalString (stdenv.buildPlatform.canExecute stdenv.hostPlatform) ''
+    installShellCompletion --cmd phpstan \
+      --bash <($out/bin/phpstan completion bash | sed 's/phpstan\.phar/phpstan/g')
   '';
 
   doInstallCheck = true;
@@ -50,7 +56,7 @@ stdenv.mkDerivation (finalAttrs: {
       owner = "phpstan";
       repo = "turbo-ext";
       tag = finalAttrs.version;
-      hash = "sha256-/Y8C2fvUXkwiFTNgnVwKeoduJYgaLtAgn9E+eW8j+Qc=";
+      hash = "sha256-elXcCY3Q0z2qJz48dm4ZPD1pdYmbbFDFVbsUgin3kPQ=";
     };
 
     turbo = php.buildPecl {
